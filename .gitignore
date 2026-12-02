@@ -32,3 +32,12 @@ venv/
 # Local AI agent settings
 .claude/settings.local.json
 .ee/
+
+# Muselet runtime / dev scratch
+__pycache__/
+*.py[cod]
+.stt-venv/
+.stt-cache/
+.agents/tmp/
+node_modules/
+*.wav.tmp

@@ -1,0 +1,52 @@
+{
+  "phase": 5,
+  "schema": {
+    "strata": [
+      {
+        "descent_question": "what does the observer see?",
+        "kind": "fixed",
+        "name": "surface"
+      },
+      {
+        "descent_question": "how is a cone of attention and a performance of a reply produced and kept alive?",
+        "kind": "project",
+        "name": "presence"
+      },
+      {
+        "descent_question": "how does speech become text and text become audible speech, offline, and how is the timing of that audio known?",
+        "kind": "project",
+        "name": "voice"
+      },
+      {
+        "descent_question": "how is a parametric character rig driven so it reads as alive and in sync?",
+        "kind": "project",
+        "name": "embodiment"
+      },
+      {
+        "descent_question": "how does this live inside a Hermes session and stay private?",
+        "kind": "project",
+        "name": "host"
+      },
+      {
+        "kind": "fixed",
+        "name": "components"
+      },
+      {
+        "kind": "fixed",
+        "name": "file-boundaries"
+      },
+      {
+        "kind": "fixed",
+        "name": "logical-flow"
+      },
+      {
+        "kind": "fixed",
+        "name": "function-map"
+      },
+      {
+        "kind": "fixed",
+        "name": "implementation"
+      }
+    ]
+  }
+}

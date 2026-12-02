@@ -1,0 +1,82 @@
+{
+  "agents": {
+    "jeff-17518-1796242723": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-17518-1796242723.fifo",
+      "inbox": [],
+      "registered_at": 1796242723
+    },
+    "jeff-18461-1796242752": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-18461-1796242752.fifo",
+      "inbox": [],
+      "registered_at": 1796242752
+    },
+    "jeff-18974-1796242769": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-18974-1796242769.fifo",
+      "inbox": [],
+      "registered_at": 1796242770
+    },
+    "jeff-20631-1796242827": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-20631-1796242827.fifo",
+      "inbox": [],
+      "registered_at": 1796242828
+    },
+    "jeff-21176-1796242848": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-21176-1796242848.fifo",
+      "inbox": [],
+      "registered_at": 1796242848
+    },
+    "jeff-22214-1796242892": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-22214-1796242892.fifo",
+      "inbox": [],
+      "registered_at": 1796242892
+    },
+    "jeff-22691-1796242911": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-22691-1796242911.fifo",
+      "inbox": [],
+      "registered_at": 1796242911
+    },
+    "jeff-59921-1796239813": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-59921-1796239813.fifo",
+      "inbox": [],
+      "registered_at": 1796239813
+    },
+    "jeff-61761-1796239862": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-61761-1796239862.fifo",
+      "inbox": [],
+      "registered_at": 1796239862
+    },
+    "jeff-62463-1796239882": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-62463-1796239882.fifo",
+      "inbox": [],
+      "registered_at": 1796239882
+    },
+    "jeff-63290-1796239901": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-63290-1796239901.fifo",
+      "inbox": [],
+      "registered_at": 1796239901
+    },
+    "jeff-64196-1796239923": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-64196-1796239923.fifo",
+      "inbox": [],
+      "registered_at": 1796239923
+    },
+    "jeff-64805-1796239935": {
+      "fifo": "/data/projects/CastIronPlatypus/muselet/.stratified-action/pipes/jeff-64805-1796239935.fifo",
+      "inbox": [],
+      "registered_at": 1796239936
+    }
+  },
+  "frontier_claims": {
+    "problem-demo-honesty": {
+      "agent": "jeff-61021-1796239842",
+      "at": 1796239842,
+      "expires_at": 1796241642,
+      "files": [],
+      "fingerprints": {},
+      "head": "0"
+    }
+  },
+  "leases": [],
+  "read_deps": {},
+  "reservations": {}
+}

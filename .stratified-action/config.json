@@ -1,0 +1,7 @@
+{
+  "embeddings": {
+    "max_input_tokens": 2048,
+    "safe_batch": 16,
+    "zdr": false
+  }
+}

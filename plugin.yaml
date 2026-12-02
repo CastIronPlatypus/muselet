@@ -1,0 +1,15 @@
+name: muselet
+version: 1.0.0
+description: >-
+  Live avatar video call: talk into your microphone, hear the answer in a local
+  voice, and watch an expressive Muse-style avatar lip-sync, blink and gesture as
+  it speaks. Turns are answered by the host Hermes model through ctx.llm; speech
+  in and out never leaves the machine.
+author: CastIronPlatypus
+license: MIT
+homepage: https://github.com/CastIronPlatypus/muselet
+provides_tools:
+  - muselet_call
+provides_commands:
+  - muselet
+kind: standalone
